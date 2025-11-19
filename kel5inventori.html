@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Inventori Gudang Mini</title>
+  <link rel="stylesheet" href="inventori.css">
+</head>
+<body>
+
+<h2>Aplikasi Inventori Gudang Mini</h2>
+
+<div class="container">
+  <div id="list"></div>
+
+  <hr>
+
+  <h3>Update Stok</h3>
+  <label>Pilih Barang:</label>
+  <select id="pilihBarang">
+    <option value="0">Keyboard</option>
+    <option value="1">Mouse</option>
+    <option value="2">Monitor</option>
+    <option value="3">Cpu</option>
+    
+  </select>
+
+  <label>Jumlah:</label>
+  <input type="number" id="jumlah" value="1">
+
+  <button onclick="tambah()">Tambah Stok</button>
+  <button onclick="kurang()">Kurangi Stok</button>
+  <button onclick="hitungTotalStok()">Hitung Total Stok</button>
+</div>
+
+<script src="inventori.js"></script>
+</body>
+</html>
